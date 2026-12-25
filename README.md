@@ -30,3 +30,4 @@ I have successfully:
 - Connected my local project to GitHub.
 
 I am now learning how Git tracks code changes!
+I am now learning Git using the VS Code Source Control panel.
