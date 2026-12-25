@@ -1,0 +1,21 @@
+# My First GitHub Project
+
+Hello! I am learning Git and GitHub.
+
+## About This Project
+
+This is my first hands-on project.
+
+## What I Am Learning
+
+- Git fundamentals
+- GitHub repositories
+- Commits
+- Branches
+- Pull Requests
+- Collaboration
+
+## My Goal
+
+To become confident in professional
+software development workflows.
