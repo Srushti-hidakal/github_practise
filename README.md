@@ -36,3 +36,8 @@ I am now learning Git using the VS Code Source Control panel.
 
 I have created my first Git branch called feature1.
 I am learning how branches allow independent development.
+
+
+## Learning Git Fetch and Pull
+
+I am learning how to download remote changes from GitHub.
