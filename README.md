@@ -31,3 +31,8 @@ I have successfully:
 
 I am now learning how Git tracks code changes!
 I am now learning Git using the VS Code Source Control panel.
+
+## Learning Git Branches
+
+I have created my first Git branch called feature1.
+I am learning how branches allow independent development.
