@@ -19,3 +19,14 @@ This is my first hands-on project.
 
 To become confident in professional
 software development workflows.
+
+## My Developer Journey
+
+I have successfully:
+
+- Created my first GitHub repository.
+- Installed Git.
+- Cloned my repository.
+- Connected my local project to GitHub.
+
+I am now learning how Git tracks code changes!
