@@ -41,3 +41,5 @@ I am learning how branches allow independent development.
 ## Learning Git Fetch and Pull
 
 I am learning how to download remote changes from GitHub.
+
+i am learning how to resolve merge conflict
